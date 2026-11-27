@@ -1,5 +1,12 @@
 # headroom-bytes
 
+[![Crates.io][crates-badge]][crates-url]
+
+[crates-badge]: https://img.shields.io/crates/v/headroom-bytes.svg
+[crates-url]: https://crates.io/crates/headroom-bytes
+
+[Documentation](https://docs.rs/headroom-bytes)
+
 Reserve space before a payload, write protocol headers into that space, and freeze the packet into a contiguous `bytes::Bytes`. Each successful prepend keeps the payload at its original address.
 
 ```rust
