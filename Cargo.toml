@@ -1,0 +1,22 @@
+[package]
+name = "headroom-bytes"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A bytes-backed packet buffer for prepending protocol headers without moving the payload."
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/headroom-bytes"
+keywords = ["bytes", "buffer", "headroom", "packet", "networking"]
+categories = ["data-structures", "network-programming"]
+include = ["/src/**", "/tests/**", "/benches/**", "/Cargo.toml", "/Cargo.lock", "/README.md", "/LICENSE"]
+
+[dependencies]
+bytes = "1.12.2"
+
+[dev-dependencies]
+criterion = { version = "0.8.2", default-features = false }
+
+[[bench]]
+name = "packet_workflows"
+harness = false
